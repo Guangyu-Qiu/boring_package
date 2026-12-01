@@ -2,6 +2,7 @@
 
 S3method(plot,boringpkg_addnums)
 export(addnums)
+export(multinum)
 importFrom(graphics,
   axis,
   legend,
